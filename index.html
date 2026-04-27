@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Server Setup Summary</title>
+    <style>
+        :root {
+            --bg: #0b0e14;
+            --card: #151921;
+            --accent: #00d2ff;
+            --text: #d1d5db;
+            --highlight: #ffffff;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 600px;
+            background: var(--card);
+            padding: 2rem;
+            border-radius: 16px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+            border: 1px solid #232936;
+        }
+
+        h1 {
+            color: var(--highlight);
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            border-left: 4px solid var(--accent);
+            padding-left: 15px;
+        }
+
+        .summary-item {
+            margin-bottom: 20px;
+        }
+
+        .summary-item strong {
+            color: var(--accent);
+            display: block;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+        }
+
+        .summary-item p {
+            margin: 0;
+            font-size: 1rem;
+            line-height: 1.5;
+        }
+
+        .divider {
+            height: 1px;
+            background: #232936;
+            margin: 20px 0;
+        }
+
+        .footer {
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        .source-link {
+            display: inline-block;
+            color: var(--bg);
+            background: var(--accent);
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: opacity 0.2s;
+        }
+
+        .source-link:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Server & Network Sum-up</h1>
+
+    <div class="summary-item">
+        <strong>Infrastruktura</strong>
+        <p>Klíčem je volba mezi Optikou (vyžaduje media konvertor) a DSL (vyžaduje modem v bridge režimu). Vše se sbíhá v routeru a následně distribuuje přes switch a patch panel.</p>
+    </div>
+
+    <div class="summary-item">
+        <strong>Housing</strong>
+        <p>Pro racky je zásadní hloubka 600 mm. Jen tak se tam vejdou výkonné servery a zbude místo na ohyby optických kabelů a chlazení.</p>
+    </div>
+
+    <div class="summary-item">
+        <strong>Konektivita</strong>
+        <p>Používáme standard CAT6 se stíněním (STP) pro eliminaci rušení. Router musí zvládat gigabitovou propustnost a mít solidní firewall (např. systém Omada).</p>
+    </div>
+
+    <div class="summary-item">
+        <strong>Bezpečnost</strong>
+        <p>Fyzická bezpečnost začíná u UPS zálohování a končí u kvalitního stíněného patch panelu pro přehlednou správu kabeláže.</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="footer">
+        <a href="source.pdf" target="_blank" class="source-link">ZOBRAZIT SOURCE PDF</a>
+    </div>
+</div>
+
+</body>
+</html>
